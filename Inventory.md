@@ -10,3 +10,5 @@
 | IT006 | External Hard Disk | 12 | Development | Available |
 | IT007 | UPS Device | 6 | Infrastructure | Maintenance |
 | IT008 | Wireless Keyboard | 20 | Administration | Available |
+
+#This inventory maintains records of IT equipment used by different departments within the organization.

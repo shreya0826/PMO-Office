@@ -1,0 +1,14 @@
+PMO PROJECT PLANNING DOCUMENT
+
+Project Objective:
+To maintain accurate records of IT equipment
+and improve resource management across departments.
+
+Project Activities:
+
+1. Identify available IT equipment.
+2. Maintain equipment inventory records.
+3. Monitor resource allocation.
+4. Update equipment quantities and status.
+5. Identify equipment requiring maintenance.
+6. Prepare inventory status reports.
